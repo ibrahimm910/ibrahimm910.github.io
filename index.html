@@ -3,9 +3,533 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Khalil-Portfolio</title>
+    <title>MD. Ibrahim Khalil - AI Researcher & Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body>
-    <p>Hello World!</p>
+<body data-theme="light">
+    <!-- Theme Toggle -->
+    <div class="theme-toggle">
+        <button id="themeBtn" class="theme-btn">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Ibrahim Khalil</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero active">
+        <div class="hero-bg"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>👋 Hello, I'm</span>
+                </div>
+                <h1 class="hero-title">
+                    MD. <span class="highlight">Ibrahim Khalil</span>
+                </h1>
+                <p class="hero-description">
+                    AI Researcher & Undergraduate Student at North South University. 
+                    Passionate about Machine Learning, Explainable AI, and Bangla NLP. 
+                    Currently researching BERT variants for Bangla dialect classification.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="navigateTo('about')">
+                        <i class="fas fa-user"></i>
+                        About Me
+                    </button>
+                    <button class="btn btn-secondary" onclick="navigateTo('projects')">
+                        <i class="fas fa-briefcase"></i>
+                        My Research
+                    </button>
+                </div>
+                <div class="scroll-indicator" onclick="navigateTo('about')">
+                    <span>Scroll Down</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fas fa-robot"></i>
+                    <span>AI Research</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-brain"></i>
+                    <span>Machine Learning</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-network-wired"></i>
+                    <span>NLP</span>
+                </div>
+                <div class="main-visual">
+                    <div class="visual-container">
+                        <div class="animated-shape shape-1"></div>
+                        <div class="animated-shape shape-2"></div>
+                        <div class="animated-shape shape-3"></div>
+                        <div class="profile-avatar">
+                            <img src="p1.jpg" alt="MD. Ibrahim Khalil" class="avatar-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>AI Researcher & Computer Science Student</h3>
+                    <p>
+                        I'm an undergraduate student pursuing B.Sc. in Computer Science and Engineering 
+                        at North South University. My passion lies in Artificial Intelligence, particularly 
+                        in Machine Learning, Natural Language Processing, and Explainable AI.
+                    </p>
+                    <p>
+                        Currently, I'm conducting research on Bangla dialect classification using BERT variants, 
+                        exploring model interpretability with LIME, and working on embedded systems projects. 
+                        I believe in creating AI systems that are not only accurate but also transparent and explainable.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Machine Learning & AI</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Natural Language Processing</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Explainable AI (XAI)</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Embedded Systems</span>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn btn-primary" onclick="navigateTo('skills')">
+                            <i class="fas fa-cogs"></i>
+                            View Skills
+                        </button>
+                        <button class="btn btn-outline" onclick="navigateTo('contact')">
+                            <i class="fas fa-paper-plane"></i>
+                            Contact Me
+                        </button>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="experience-cards">
+                        <div class="exp-card">
+                            <div class="exp-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="exp-content">
+                                <h4>North South University</h4>
+                                <p>B.Sc. in Computer Science & Engineering</p>
+                                <small>2022 - 2026 | CGPA: 2.67/4.00</small>
+                            </div>
+                        </div>
+                        <div class="exp-card">
+                            <div class="exp-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="exp-content">
+                                <h4>Research Publication</h4>
+                                <p>Comparative Analysis of BERT-based Models</p>
+                                <small>Under review in Q1 Journal</small>
+                            </div>
+                        </div>
+                        <div class="exp-card">
+                            <div class="exp-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="exp-content">
+                                <h4>AI Developer</h4>
+                                <p>Specialized in NLP and Explainable AI</p>
+                                <small>Python, TensorFlow, PyTorch</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Skills</h2>
+                <p class="section-subtitle">Technologies I work with</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-robot"></i>
+                        AI & ML
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">TensorFlow/PyTorch</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">scikit-learn</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">LIME (XAI)</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Development
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C/C++</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML/CSS</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Embedded C</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i>
+                        Tools & Platforms
+                    </h3>
+                    <div class="tools-grid">
+                        <div class="tool-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-code"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-flask"></i>
+                            <span>Jupyter</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-microchip"></i>
+                            <span>STM32Cube</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Matplotlib</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-navigation">
+                <button class="nav-arrow prev" onclick="navigateTo('about')">
+                    <i class="fas fa-chevron-left"></i>
+                    Back to About
+                </button>
+                <button class="nav-arrow next" onclick="navigateTo('projects')">
+                    View Research
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Research & Projects</h2>
+                <p class="section-subtitle">Academic and Personal Projects</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">Research</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Bangla Dialect Classification</h3>
+                        <p class="project-description">
+                            Comparative study using BERT, RoBERTa, BanglaBERT, ELECTRA, and FinBERT 
+                            on BanglaDial dataset. Model interpretability using LIME and Random Forest.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">BERT</span>
+                            <span class="tech-tag">LIME</span>
+                            <span class="tech-tag">NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">XAI</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">LIME Model Interpretation</h3>
+                        <p class="project-description">
+                            Built Random Forest classification pipeline with LIME for visual model 
+                            explanations. Feature importance analysis and decision transparency.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">LIME</span>
+                            <span class="tech-tag">scikit-learn</span>
+                            <span class="tech-tag">XAI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">Embedded</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">STM32 Ultrasonic Sensor</h3>
+                        <p class="project-description">
+                            Interfaced ultrasonic distance sensor with STM32 microcontroller and 
+                            displayed output on SSD1306 OLED using I²C communication.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Embedded C</span>
+                            <span class="tech-tag">STM32</span>
+                            <span class="tech-tag">I²C</span>
+                            <span class="tech-tag">OLED</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-navigation">
+                <button class="nav-arrow prev" onclick="navigateTo('skills')">
+                    <i class="fas fa-chevron-left"></i>
+                    Back to Skills
+                </button>
+                <button class="nav-arrow next" onclick="navigateTo('contact')">
+                    Get In Touch
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's collaborate on research</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's talk about AI Research</h3>
+                    <p>
+                        I'm always interested in collaborating on AI research projects, 
+                        particularly in NLP, Explainable AI, and Machine Learning. 
+                        Whether you have a research idea or want to discuss AI possibilities, 
+                        I'd love to connect!
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <span>ibrahim.khalilhd9@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <span>+880 1752-246488</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <span>Bashundhara, Dhaka, Bangladesh</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <h4>Education</h4>
+                                <span>North South University</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/ibrahim-khalil-a148a623a" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/ibrahimm910" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:ibrahim.khalil@northsouth.edu" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fas fa-graduation-cap"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+            <div class="section-navigation">
+                <button class="nav-arrow prev" onclick="navigateTo('projects')">
+                    <i class="fas fa-chevron-left"></i>
+                    Back to Projects
+                </button>
+                <button class="nav-arrow home" onclick="navigateTo('home')">
+                    <i class="fas fa-home"></i>
+                    Back to Home
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
