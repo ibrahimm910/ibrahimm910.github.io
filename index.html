@@ -1,535 +1,484 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MD. Ibrahim Khalil - AI Researcher & Developer</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD. Ibrahim Khalil — AI Researcher & Developer</title>
+<meta name="description" content="MD. Ibrahim Khalil — AI Researcher, Junior AI Engineer & Head of Data Annotator. Computer Science graduate researcher at North South University working on transformers, explainable AI, computer vision and NLP.">
+<meta name="theme-color" content="#0b0f19">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
 </head>
-<body data-theme="light">
-    <!-- Theme Toggle -->
-    <div class="theme-toggle">
-        <button id="themeBtn" class="theme-btn">
-            <i class="fas fa-moon"></i>
-        </button>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="bg-grid" aria-hidden="true"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="navbar-blur" aria-hidden="true"></div>
+  <div class="nav-container">
+    <a href="#home" class="nav-logo" aria-label="Md. Ibrahim Khalil — Home">
+      <svg class="nav-logo-mark" width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="navLogoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#2c4d94"/>
+            <stop offset="1" stop-color="#4fb0a5"/>
+          </linearGradient>
+        </defs>
+        <rect width="40" height="40" rx="11" fill="url(#navLogoGrad)"/>
+        <text x="20" y="26" text-anchor="middle" font-family="'Inter',sans-serif" font-size="15" font-weight="800" fill="#ffffff" letter-spacing="0.3">IK</text>
+        <circle cx="31" cy="10" r="1.6" fill="#ffffff" opacity="0.9"/>
+        <circle cx="35.5" cy="14" r="1.1" fill="#ffffff" opacity="0.65"/>
+        <line x1="31" y1="10" x2="35.5" y2="14" stroke="#ffffff" stroke-width="0.8" opacity="0.55"/>
+      </svg>
+      <span class="nav-logo-text">Ibrahim<span>.</span>Khalil</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home" class="nav-link active" data-nav>Home</a></li>
+      <li><a href="#about" class="nav-link" data-nav>About</a></li>
+      <li><a href="#experience" class="nav-link" data-nav>Experience</a></li>
+      <li><a href="#education" class="nav-link" data-nav>Education</a></li>
+      <li><a href="#research" class="nav-link" data-nav>Research</a></li>
+      <li><a href="#skills" class="nav-link" data-nav>Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-nav>Projects</a></li>
+      <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light / dark theme">
+        <i class="fas fa-sun icon-sun"></i>
+        <i class="fas fa-moon icon-moon"></i>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
     </div>
+  </div>
+</nav>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <span class="logo-text">Ibrahim Khalil</span>
+<main id="main">
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content reveal">
+        <div class="hero-badge">👋 Hello, I'm</div>
+        <h1 class="hero-title">MD. <span class="highlight">Ibrahim Khalil</span></h1>
+        <p class="hero-role">Junior AI Engineer &amp; Head of Data Annotator</p>
+        <p class="hero-tagline">
+          <span>Machine Learning</span><i class="fas fa-diamond sep"></i>
+          <span>Explainable AI</span><i class="fas fa-diamond sep"></i>
+          <span>Computer Vision</span><i class="fas fa-diamond sep"></i>
+          <span>NLP</span>
+        </p>
+        <p class="hero-description">
+          Machine Learning &amp; Vision AI researcher specializing in transformer architectures,
+          medical image analysis, explainable AI and model generalization — currently building and
+          leading annotation pipelines and ML systems at The Island.
+        </p>
+        <div class="hero-buttons">
+          <a href="#research" class="btn btn-primary"><i class="fas fa-book-open"></i> View Research</a>
+          <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/ibrahimm910" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/ibrahim-khalil-a148a623a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.researchgate.net/profile/Md-Khalil-17" target="_blank" rel="noopener" aria-label="ResearchGate"><i class="fab fa-researchgate"></i></a>
+          <a href="https://scholar.google.com/citations?user=A_3R3xAAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+          <a href="mailto:ibrahimkhalilhd9@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="avatar-ring">
+          <img src="profile-photo.jpg" alt="MD. Ibrahim Khalil" class="avatar-image" width="260" height="260" loading="eager">
+        </div>
+        <div class="floating-card card-1"><i class="fas fa-robot"></i><span>AI Engineering</span></div>
+        <div class="floating-card card-2"><i class="fas fa-tags"></i><span>Data Annotation</span></div>
+        <div class="floating-card card-3"><i class="fas fa-brain"></i><span>Vision Transformers</span></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span>Scroll</span><i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">About</span>
+        <h2 class="section-title">Get to know me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h3>ML &amp; Vision AI Researcher</h3>
+          <p>
+            I'm a Computer Science &amp; Engineering graduate researcher at North South University,
+            specializing in transformer architectures, medical image analysis, explainable AI and
+            model generalization. I care as much about <em>why</em> a model makes a decision as
+            about how accurate it is.
+          </p>
+          <p>
+            Day to day, I lead data annotation pipelines (CVAT, Roboflow) and contribute to ML model
+            development and deployment as a Junior AI Engineer at The Island, alongside an active
+            research pipeline spanning vision transformers, YOLO-based detection, LLMs and
+            explainable AI.
+          </p>
+          <ul class="about-features">
+            <li><i class="fas fa-check"></i> Machine Learning &amp; Deep Learning</li>
+            <li><i class="fas fa-check"></i> Computer Vision &amp; Medical Imaging</li>
+            <li><i class="fas fa-check"></i> Explainable AI (LIME, SHAP)</li>
+            <li><i class="fas fa-check"></i> Data Annotation &amp; Dataset Engineering</li>
+          </ul>
+        </div>
+        <div class="about-cards reveal">
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-file-alt"></i></div>
+            <div><h4>6 Research Publications</h4><p>Vision transformers, YOLO, LLMs &amp; explainable AI</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-briefcase"></i></div>
+            <div><h4>Junior AI Engineer &amp; Head of Data Annotator</h4><p>The Island · 2025 – Present</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><h4>Based in Dhaka, Bangladesh</h4><p>Bashundhara, Dhaka</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="about-gallery reveal">
+        <figure class="gallery-item">
+          <img src="data-island.jpg" alt="Md. Ibrahim Khalil at The Island office" loading="lazy">
+          <figcaption>At The Data Island — building AI reality</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="team-photo.jpg" alt="Md. Ibrahim Khalil with colleagues at an AI research symposium" loading="lazy">
+          <figcaption>With the research team, NSU CSE symposium</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Experience</span>
+        <h2 class="section-title">Professional experience</h2>
+      </div>
+      <div class="exp-list reveal">
+        <div class="exp-item">
+          <div class="exp-icon"><i class="fas fa-robot"></i></div>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>Junior AI Engineer &amp; Head of Data Annotator</h3>
+              <span class="exp-date">2025 – Present</span>
             </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+            <span class="exp-company">The Island</span>
+            <ul>
+              <li>Contributing to machine learning model development, experimentation and deployment-oriented system improvements.</li>
+              <li>Leading image annotation using CVAT and Roboflow for computer vision datasets.</li>
+              <li>Preparing high-quality labeled data to support real-world AI applications.</li>
+              <li>Progressed from Data Annotator to this role upon completing the B.Sc. degree.</li>
             </ul>
-            <div class="nav-toggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+          </div>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero active">
-        <div class="hero-bg"></div>
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span>👋 Hello, I'm</span>
-                </div>
-                <h1 class="hero-title">
-                    MD. <span class="highlight">Ibrahim Khalil</span>
-                </h1>
-                <p class="hero-description">
-                    AI Researcher & Undergraduate Student at North South University. 
-                    Passionate about Machine Learning, Explainable AI, and Bangla NLP. 
-                    Currently researching BERT variants for Bangla dialect classification.
-                </p>
-                <div class="hero-buttons">
-                    <button class="btn btn-primary" onclick="navigateTo('about')">
-                        <i class="fas fa-user"></i>
-                        About Me
-                    </button>
-                    <button class="btn btn-secondary" onclick="navigateTo('projects')">
-                        <i class="fas fa-briefcase"></i>
-                        My Research
-                    </button>
-                </div>
-                <div class="scroll-indicator" onclick="navigateTo('about')">
-                    <span>Scroll Down</span>
-                    <i class="fas fa-chevron-down"></i>
-                </div>
+        <div class="exp-item">
+          <div class="exp-icon"><i class="fas fa-tags"></i></div>
+          <div class="exp-body">
+            <div class="exp-head">
+              <h3>Data Annotator (Computer Vision)</h3>
+              <span class="exp-date">2024 – 2025</span>
             </div>
-            <div class="hero-visual">
-                <div class="floating-card card-1">
-                    <i class="fas fa-robot"></i>
-                    <span>AI Research</span>
-                </div>
-                <div class="floating-card card-2">
-                    <i class="fas fa-brain"></i>
-                    <span>Machine Learning</span>
-                </div>
-                <div class="floating-card card-3">
-                    <i class="fas fa-network-wired"></i>
-                    <span>NLP</span>
-                </div>
-                <div class="main-visual">
-                    <div class="visual-container">
-                        <div class="animated-shape shape-1"></div>
-                        <div class="animated-shape shape-2"></div>
-                        <div class="animated-shape shape-3"></div>
-                        <div class="profile-avatar">
-                            <img src="p1.jpg" alt="MD. Ibrahim Khalil" class="avatar-image">
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <span class="exp-company">The Island</span>
+            <ul>
+              <li>Completed one year of hands-on experience in image annotation and dataset preparation.</li>
+              <li>Used CVAT and Roboflow for bounding box, segmentation and classification labeling tasks.</li>
+              <li>Ensured annotation quality and consistency to improve model training accuracy and performance.</li>
+            </ul>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="section-bg"></div>
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Get to know me better</p>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>AI Researcher & Computer Science Student</h3>
-                    <p>
-                        I'm an undergraduate student pursuing B.Sc. in Computer Science and Engineering 
-                        at North South University. My passion lies in Artificial Intelligence, particularly 
-                        in Machine Learning, Natural Language Processing, and Explainable AI.
-                    </p>
-                    <p>
-                        Currently, I'm conducting research on Bangla dialect classification using BERT variants, 
-                        exploring model interpretability with LIME, and working on embedded systems projects. 
-                        I believe in creating AI systems that are not only accurate but also transparent and explainable.
-                    </p>
-                    <div class="about-features">
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Machine Learning & AI</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Natural Language Processing</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Explainable AI (XAI)</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Embedded Systems</span>
-                        </div>
-                    </div>
-                    <div class="action-buttons">
-                        <button class="btn btn-primary" onclick="navigateTo('skills')">
-                            <i class="fas fa-cogs"></i>
-                            View Skills
-                        </button>
-                        <button class="btn btn-outline" onclick="navigateTo('contact')">
-                            <i class="fas fa-paper-plane"></i>
-                            Contact Me
-                        </button>
-                    </div>
-                </div>
-                <div class="about-visual">
-                    <div class="experience-cards">
-                        <div class="exp-card">
-                            <div class="exp-icon">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                            <div class="exp-content">
-                                <h4>North South University</h4>
-                                <p>B.Sc. in Computer Science & Engineering</p>
-                                <small>2022 - 2026 | CGPA: 2.67/4.00</small>
-                            </div>
-                        </div>
-                        <div class="exp-card">
-                            <div class="exp-icon">
-                                <i class="fas fa-file-alt"></i>
-                            </div>
-                            <div class="exp-content">
-                                <h4>Research Publication</h4>
-                                <p>Comparative Analysis of BERT-based Models</p>
-                                <small>Under review in Q1 Journal</small>
-                            </div>
-                        </div>
-                        <div class="exp-card">
-                            <div class="exp-icon">
-                                <i class="fas fa-code"></i>
-                            </div>
-                            <div class="exp-content">
-                                <h4>AI Developer</h4>
-                                <p>Specialized in NLP and Explainable AI</p>
-                                <small>Python, TensorFlow, PyTorch</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- Education -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Education</span>
+        <h2 class="section-title">Academic background</h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content">
+            <h4>B.Sc. in Computer Science &amp; Engineering</h4>
+            <p>North South University, Dhaka</p>
+            <span class="timeline-meta">May 2022 – 2026</span>
+          </div>
         </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="section-bg"></div>
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">My Skills</h2>
-                <p class="section-subtitle">Technologies I work with</p>
-            </div>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3 class="category-title">
-                        <i class="fas fa-robot"></i>
-                        AI & ML
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Python</span>
-                                <span class="skill-percent">95%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="95"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">TensorFlow/PyTorch</span>
-                                <span class="skill-percent">85%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">scikit-learn</span>
-                                <span class="skill-percent">90%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="90"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">LIME (XAI)</span>
-                                <span class="skill-percent">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="80"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3 class="category-title">
-                        <i class="fas fa-code"></i>
-                        Development
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">C/C++</span>
-                                <span class="skill-percent">85%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">JavaScript</span>
-                                <span class="skill-percent">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="80"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">HTML/CSS</span>
-                                <span class="skill-percent">85%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Embedded C</span>
-                                <span class="skill-percent">75%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="75"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3 class="category-title">
-                        <i class="fas fa-tools"></i>
-                        Tools & Platforms
-                    </h3>
-                    <div class="tools-grid">
-                        <div class="tool-item">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
-                        </div>
-                        <div class="tool-item">
-                            <i class="fas fa-code"></i>
-                            <span>VS Code</span>
-                        </div>
-                        <div class="tool-item">
-                            <i class="fas fa-flask"></i>
-                            <span>Jupyter</span>
-                        </div>
-                        <div class="tool-item">
-                            <i class="fas fa-microchip"></i>
-                            <span>STM32Cube</span>
-                        </div>
-                        <div class="tool-item">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="tool-item">
-                            <i class="fas fa-chart-bar"></i>
-                            <span>Matplotlib</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="section-navigation">
-                <button class="nav-arrow prev" onclick="navigateTo('about')">
-                    <i class="fas fa-chevron-left"></i>
-                    Back to About
-                </button>
-                <button class="nav-arrow next" onclick="navigateTo('projects')">
-                    View Research
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-school"></i></div>
+          <div class="timeline-content">
+            <h4>HSC</h4>
+            <p>Rajshahi Govt. City College, Rajshahi</p>
+            <span class="timeline-meta">GPA 5.00 · 2020</span>
+          </div>
         </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="section-bg"></div>
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">My Research & Projects</h2>
-                <p class="section-subtitle">Academic and Personal Projects</p>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" class="project-link">
-                                    <i class="fas fa-eye"></i>
-                                </a>
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-badge">Research</div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Bangla Dialect Classification</h3>
-                        <p class="project-description">
-                            Comparative study using BERT, RoBERTa, BanglaBERT, ELECTRA, and FinBERT 
-                            on BanglaDial dataset. Model interpretability using LIME and Random Forest.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">BERT</span>
-                            <span class="tech-tag">LIME</span>
-                            <span class="tech-tag">NLP</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" class="project-link">
-                                    <i class="fas fa-eye"></i>
-                                </a>
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-badge">XAI</div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">LIME Model Interpretation</h3>
-                        <p class="project-description">
-                            Built Random Forest classification pipeline with LIME for visual model 
-                            explanations. Feature importance analysis and decision transparency.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">LIME</span>
-                            <span class="tech-tag">scikit-learn</span>
-                            <span class="tech-tag">XAI</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" class="project-link">
-                                    <i class="fas fa-eye"></i>
-                                </a>
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-badge">Embedded</div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">STM32 Ultrasonic Sensor</h3>
-                        <p class="project-description">
-                            Interfaced ultrasonic distance sensor with STM32 microcontroller and 
-                            displayed output on SSD1306 OLED using I²C communication.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Embedded C</span>
-                            <span class="tech-tag">STM32</span>
-                            <span class="tech-tag">I²C</span>
-                            <span class="tech-tag">OLED</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="section-navigation">
-                <button class="nav-arrow prev" onclick="navigateTo('skills')">
-                    <i class="fas fa-chevron-left"></i>
-                    Back to Skills
-                </button>
-                <button class="nav-arrow next" onclick="navigateTo('contact')">
-                    Get In Touch
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-school"></i></div>
+          <div class="timeline-content">
+            <h4>SSC</h4>
+            <p>Rajshahi Shiksha Board Model School &amp; College</p>
+            <span class="timeline-meta">GPA 5.00 · 2018</span>
+          </div>
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="section-bg"></div>
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's collaborate on research</p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's talk about AI Research</h3>
-                    <p>
-                        I'm always interested in collaborating on AI research projects, 
-                        particularly in NLP, Explainable AI, and Machine Learning. 
-                        Whether you have a research idea or want to discuss AI possibilities, 
-                        I'd love to connect!
-                    </p>
-                    <div class="contact-methods">
-                        <div class="contact-method">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <span>ibrahim.khalilhd9@gmail.com</span>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Phone</h4>
-                                <span>+880 1752-246488</span>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <span>Bashundhara, Dhaka, Bangladesh</span>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <i class="fas fa-university"></i>
-                            <div>
-                                <h4>Education</h4>
-                                <span>North South University</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/ibrahim-khalil-a148a623a" class="social-link">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://github.com/ibrahimm910" class="social-link">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="mailto:ibrahim.khalil@northsouth.edu" class="social-link">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                        <a href="#" class="social-link">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                    </div>
-                </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" placeholder="Subject">
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Your Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary full-width">
-                        <i class="fas fa-paper-plane"></i>
-                        Send Message
-                    </button>
-                </form>
-            </div>
-            <div class="section-navigation">
-                <button class="nav-arrow prev" onclick="navigateTo('projects')">
-                    <i class="fas fa-chevron-left"></i>
-                    Back to Projects
-                </button>
-                <button class="nav-arrow home" onclick="navigateTo('home')">
-                    <i class="fas fa-home"></i>
-                    Back to Home
-                </button>
-            </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-school"></i></div>
+          <div class="timeline-content">
+            <h4>JSC</h4>
+            <p>Rajshahi Shiksha Board Model School &amp; College</p>
+            <span class="timeline-meta">GPA 5.00 · 2015</span>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js"></script>
+  <!-- Research -->
+  <section id="research" class="section alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Research</span>
+        <h2 class="section-title">Publications</h2>
+        <p class="section-subtitle">
+          More on <a href="https://www.researchgate.net/profile/Md-Khalil-17" target="_blank" rel="noopener">ResearchGate</a>
+          and <a href="https://scholar.google.com/citations?user=A_3R3xAAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        </p>
+      </div>
+      <div class="research-list reveal">
+
+        <article class="research-item">
+          <div class="research-status status-preprint">Preprint · May 2026</div>
+          <div class="research-body">
+            <h3>MultiSoc-4D: A Benchmark for Diagnosing Instruction-Induced Label Collapse in Closed-Set LLM Annotation of Bengali Social Media</h3>
+            <p>A benchmark diagnosing instruction-induced label collapse when LLMs are used for closed-set annotation of Bengali social media content.</p>
+            <div class="research-tags"><span>LLMs</span><span>Bengali NLP</span></div>
+          </div>
+          <a class="research-link" href="https://www.researchgate.net/publication/404712874_MultiSoc-4D_A_Benchmark_for_Diagnosing_Instruction-Induced_Label_Collapse_in_Closed-Set_LLM_Annotation_of_Bengali_Social_Media" target="_blank" rel="noopener">View Paper <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="research-item">
+          <div class="research-status status-conference">Conference Paper · Apr 2026</div>
+          <div class="research-body">
+            <h3>A Comparative Analysis of YOLO Variants with Improved YOLOv12m Model for Students' Classroom Behavior Detection</h3>
+            <p>Proposed and benchmarked an enhanced YOLOv12m-based behavior detection model, targeting ICCIT 2025, improving precision through data augmentation and architecture tuning.</p>
+            <div class="research-tags"><span>Computer Vision</span><span>YOLO</span></div>
+          </div>
+          <a class="research-link" href="https://www.researchgate.net/publication/406965816_A_Comparative_Analysis_of_YOLO_Variants_with_Improved_YOLOv12m_Model_for_Students'_Classroom_Behavior_Detection" target="_blank" rel="noopener">View Paper <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="research-item">
+          <div class="research-status status-conference">Conference Paper · Mar 2026</div>
+          <div class="research-body">
+            <h3>Leveraging Vision-Language Models for Movie Genre Prediction: A Comparative Analysis of BLIP, CLIP, ViLT, and FLaVA</h3>
+            <p>Compares BLIP, CLIP, ViLT and FLaVA vision-language models for predicting movie genres from visual and textual cues.</p>
+            <div class="research-tags"><span>Vision-Language</span><span>Multimodal</span></div>
+          </div>
+          <a class="research-link" href="https://www.researchgate.net/publication/406155807_Leveraging_Vision-Language_Models_for_Movie_Genre_Prediction_A_Comparative_Analysis_of_BLIP_CLIP_ViLT_and_FLaVA" target="_blank" rel="noopener">View Paper <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="research-item">
+          <div class="research-status status-conference">Conference Paper · Mar 2026</div>
+          <div class="research-body">
+            <h3>Bone Fracture Detection Using Vision Transformers: A Comparative Analysis of the Pooling-Based Vision Transformer (PiT) and the Causal Transformer (CaFormer) Models</h3>
+            <p>Comparative evaluation of PiT and CaFormer on X-ray imagery, targeting SaTC2026 — PiT showed superior generalization on clinical data.</p>
+            <div class="research-tags"><span>Vision Transformers</span><span>Medical Imaging</span></div>
+          </div>
+          <a class="research-link" href="https://www.researchgate.net/publication/406158773_Bone_Fracture_Detection_Using_Vision_Transformers_A_Comparative_Analysis_of_the_Pooling-Based_Vision_Transformer_PiT_and_the_Causal_Transformer_CaFormer_Models" target="_blank" rel="noopener">View Paper <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="research-item">
+          <div class="research-status status-conference">Conference Paper · Feb 2026</div>
+          <div class="research-body">
+            <h3>Feature Engineering and Ensemble Classifiers for Robust Cardiovascular Disease Detection</h3>
+            <p>Feature engineering combined with ensemble classifiers to improve cardiovascular disease detection.</p>
+            <div class="research-tags"><span>Machine Learning</span><span>Healthcare</span></div>
+          </div>
+          <a class="research-link" href="https://www.researchgate.net/publication/403375329_Feature_Engineering_and_Ensemble_Classifiers_for_Robust_Cardiovascular_Disease_Detection" target="_blank" rel="noopener">View Paper <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="research-item">
+          <div class="research-status status-preprint">Preprint · Jan 2026</div>
+          <div class="research-body">
+            <h3>Bengali MemeNet (BMN): A Multimodal Framework for Sentiment Classification of Bengali Memes</h3>
+            <p>A multimodal framework combining image and text signals to classify sentiment in Bengali memes.</p>
+            <div class="research-tags"><span>Multimodal</span><span>Bengali NLP</span></div>
+          </div>
+          <a class="research-link" href="https://www.researchgate.net/publication/400203340_Bengali_MemeNet_BMN_A_Multimodal_Framework_for_Sentiment_Classification_of_Bengali_Memes" target="_blank" rel="noopener">View Paper <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Skills</span>
+        <h2 class="section-title">Technologies I work with</h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-category">
+          <h3><i class="fas fa-code"></i> Programming Languages</h3>
+          <div class="tag-cloud">
+            <span>Python</span><span>C++</span><span>C</span><span>Java</span><span>SQL</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-robot"></i> Deep Learning &amp; ML</h3>
+          <div class="tag-cloud">
+            <span>PyTorch</span><span>TensorFlow</span><span>YOLOv9/v11</span><span>Hugging Face Transformers</span>
+            <span>PEFT</span><span>QLoRA</span><span>LangChain</span><span>Scikit-learn</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-eye"></i> Computer Vision &amp; NLP</h3>
+          <div class="tag-cloud"><span>OpenCV</span><span>Transformers</span></div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-lightbulb"></i> Explainable AI</h3>
+          <div class="tag-cloud"><span>LIME</span><span>SHAP</span></div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-chart-bar"></i> Data Analysis</h3>
+          <div class="tag-cloud"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span></div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-tools"></i> Tools &amp; Platforms</h3>
+          <div class="tag-cloud">
+            <span>CVAT</span><span>Roboflow</span><span>Git</span><span>STM32</span>
+            <span>LaTeX</span><span>Overleaf</span><span>Canva</span><span>MS Office</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Projects</span>
+        <h2 class="section-title">Selected research projects</h2>
+      </div>
+      <div class="projects-grid reveal">
+        <div class="project-card featured">
+          <div class="project-image" style="background-image:url('images (3).jpg')">
+            <div class="project-badge">RAG Chatbot</div>
+          </div>
+          <div class="project-content">
+            <h3>ECE_BOT</h3>
+            <p>A Retrieval-Augmented Generation chatbot for the ECE department — chunked department documents with LangChain, embedded them with Sentence-Transformers, indexed them in a FAISS/Chroma vector store, and served grounded answers through a 4-bit quantized Llama-3-8B model over a RetrievalQA pipeline.</p>
+            <div class="project-tech"><span>LangChain</span><span>Llama 3</span><span>FAISS / Chroma</span><span>Sentence-Transformers</span></div>
+          </div>
+        </div>
+        <div class="project-card featured">
+          <div class="project-image gantt-visual">
+            <div class="gantt-bar" style="flex:5">P1</div>
+            <div class="gantt-bar" style="flex:3">P2</div>
+            <div class="gantt-bar" style="flex:8">P3</div>
+            <div class="gantt-bar" style="flex:6">P4</div>
+            <div class="gantt-bar" style="flex:4">P5</div>
+            <div class="project-badge">CSE323 · Operating Systems</div>
+          </div>
+          <div class="project-content">
+            <h3>CPU Scheduling Simulator</h3>
+            <p>A C-based simulator implementing six CPU scheduling algorithms — FCFS, SJF, SRTF, Round Robin, and Priority (non-preemptive &amp; preemptive) — with Gantt-chart visualization and a comparative-analysis mode. On the benchmark dataset, SRTF achieved the lowest average waiting (6.40) and turnaround time (11.60), while Round Robin gave the best response time (2.80).</p>
+            <div class="project-tech"><span>C</span><span>Operating Systems</span><span>Algorithms</span></div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image" style="background-image:url('images.jpg')">
+            <div class="project-badge">Explainable AI</div>
+          </div>
+          <div class="project-content">
+            <h3>Explainable AI System using LIME and Random Forest</h3>
+            <p>Developed an interpretable classification framework with LIME to visualize feature contributions alongside Random Forest predictions.</p>
+            <div class="project-tech"><span>Python</span><span>LIME</span><span>Scikit-learn</span></div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image" style="background-image:url('images (2).jpg')">
+            <div class="project-badge">Medical Imaging</div>
+          </div>
+          <div class="project-content">
+            <h3>Vision Transformer-Based Medical Imaging Models</h3>
+            <p>Benchmarked transformer-based models for medical fracture and anomaly detection with augmentation and cross-validation strategies.</p>
+            <div class="project-tech"><span>Vision Transformers</span><span>PyTorch</span></div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image" style="background-image:url('pexels-photo-8386440.webp')">
+            <div class="project-badge">Computer Vision</div>
+          </div>
+          <div class="project-content">
+            <h3>YOLOv11 Performance Improvement</h3>
+            <p>Enhanced object detection accuracy through data engineering and architecture-level optimization.</p>
+            <div class="project-tech"><span>YOLOv11</span><span>Data Engineering</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Contact</span>
+        <h2 class="section-title">Let's collaborate on research</h2>
+        <p class="section-subtitle">Open to research collaborations in Computer Vision, NLP and Explainable AI.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <a class="contact-method" href="mailto:ibrahimkhalilhd9@gmail.com">
+          <i class="fas fa-envelope"></i>
+          <div><h4>Email</h4><span>ibrahimkhalilhd9@gmail.com</span></div>
+        </a>
+        <a class="contact-method" href="tel:+8801752246488">
+          <i class="fas fa-phone"></i>
+          <div><h4>Phone</h4><span>+880 1752-246488</span></div>
+        </a>
+        <div class="contact-method">
+          <i class="fas fa-map-marker-alt"></i>
+          <div><h4>Location</h4><span>Bashundhara, Dhaka, Bangladesh</span></div>
+        </div>
+        <div class="contact-method">
+          <i class="fas fa-university"></i>
+          <div><h4>Education</h4><span>North South University</span></div>
+        </div>
+      </div>
+      <div class="social-row reveal">
+        <a href="https://github.com/ibrahimm910" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/ibrahim-khalil-a148a623a" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://www.researchgate.net/profile/Md-Khalil-17" target="_blank" rel="noopener"><i class="fab fa-researchgate"></i> ResearchGate</a>
+        <a href="https://scholar.google.com/citations?user=A_3R3xAAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> MD. Ibrahim Khalil</span>
+    <a href="#home" class="back-top"><i class="fas fa-arrow-up"></i> Back to top</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
